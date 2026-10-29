@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Advanced Data Structures in C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 1** (1 Easy)
+**Problems solved: 2** (2 Easy)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -11,3 +11,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | Problem | Difficulty | Attempts | Solved |
 |---|---|---|---|
 | [Fix: It Won't Compile](M01-foundations/fix-compile) | Easy | 3 | 27 Oct 2026, 15:33 |
+| [Hello, DSA!](M01-foundations/hello-dsa) | Easy | 2 | 29 Oct 2026, 23:27 |
