@@ -1,7 +1,13 @@
 # DSA practice in C++
 
-My accepted solutions from the course *Advanced Data Structures in C++*, published when a submission passes every test on the course's local judge.
+My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 0**
+**Problems solved: 1** (1 Easy)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
+
+## M1: C++ Foundations
+
+| Problem | Difficulty | Attempts | Solved |
+|---|---|---|---|
+| [Fix: It Won't Compile](M01-foundations/fix-compile) | Easy | 5 | 31 Oct 2026, 12:53 |
