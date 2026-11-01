@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 5** (5 Easy)
+**Problems solved: 6** (6 Easy)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -15,3 +15,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | [Welcome Board](M01-foundations/welcome-name) | Easy | 3 | 31 Oct 2026, 12:55 |
 | [Big Sum](M01-foundations/big-sum) | Easy | 1 | 31 Oct 2026, 12:56 |
 | [Fix: Uptime Clock](M01-foundations/seconds-to-time) | Easy | 2 | 1 Nov 2026, 23:02 |
+| [Fix: Guest List](M01-foundations/greet-lines) | Easy | 1 | 1 Nov 2026, 23:05 |
