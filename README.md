@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Advanced Data Structures in C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 5** (5 Easy)
+**Problems solved: 4** (4 Easy)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -10,7 +10,6 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 
 | Problem | Difficulty | Attempts | Solved |
 |---|---|---|---|
-| [Big Sum](M01-foundations/big-sum) | Easy | 6 | 29 Oct 2026, 23:38 |
 | [Fix: Uptime Clock](M01-foundations/seconds-to-time) | Easy | 4 | 2 Nov 2026, 15:29 |
 | [Fix: Guest List](M01-foundations/greet-lines) | Easy | 2 | 29 Oct 2026, 23:50 |
 | [Class Average](M01-foundations/average-marks) | Easy | 1 | 30 Oct 2026, 00:00 |
