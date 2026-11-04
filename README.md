@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 12** (9 Easy, 3 Medium)
+**Problems solved: 13** (10 Easy, 3 Medium)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -22,3 +22,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | [Leap Years](M01-foundations/leap-year) | Easy | 1 | 1 Nov 2026, 23:56 |
 | [Fix: Triangle Inspector](M01-foundations/triangle-kind) | Medium | 2 | 1 Nov 2026, 23:58 |
 | [Pocket Calculator](M01-foundations/mini-calculator) | Medium | 4 | 4 Nov 2026, 16:14 |
+| [Digit Sum](M01-foundations/digit-sum) | Easy | 1 | 4 Nov 2026, 16:24 |
