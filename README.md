@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 15** (12 Easy, 3 Medium)
+**Problems solved: 16** (12 Easy, 4 Medium)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -25,3 +25,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | [Digit Sum](M01-foundations/digit-sum) | Easy | 1 | 4 Nov 2026, 16:24 |
 | [Mirror Number](M01-foundations/reverse-number) | Easy | 3 | 4 Nov 2026, 19:59 |
 | [Star Pyramid](M01-foundations/star-pyramid) | Easy | 1 | 4 Nov 2026, 20:23 |
+| [Fix: Collatz Steps](M01-foundations/collatz-steps) | Medium | 1 | 6 Nov 2026, 09:49 |
