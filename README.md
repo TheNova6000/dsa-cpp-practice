@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 17** (12 Easy, 5 Medium)
+**Problems solved: 18** (13 Easy, 5 Medium)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -27,3 +27,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | [Star Pyramid](M01-foundations/star-pyramid) | Easy | 1 | 4 Nov 2026, 20:23 |
 | [Fix: Collatz Steps](M01-foundations/collatz-steps) | Medium | 1 | 6 Nov 2026, 09:49 |
 | [Prime or Not](M01-foundations/prime-check) | Medium | 7 | 7 Nov 2026, 17:09 |
+| [Fix: Sort Three](M01-foundations/fix-sort-three) | Easy | 1 | 30 Nov 2026, 19:30 |
