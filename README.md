@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 23** (18 Easy, 5 Medium)
+**Problems solved: 24** (18 Easy, 6 Medium)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -38,3 +38,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | [Runner-up Score](M02-arrays-strings-vectors/second-largest) | Easy | 6 | 10 Dec 2026, 12:05 |
 | [Fix: Grace Marks](M02-arrays-strings-vectors/fix-pass-vector) | Easy | 1 | 10 Dec 2026, 12:06 |
 | [Unique Roll Numbers](M02-arrays-strings-vectors/dedupe-sorted) | Easy | 5 | 10 Dec 2026, 12:33 |
+| [Carousel Rotation](M02-arrays-strings-vectors/rotate-right) | Medium | 3 | 10 Dec 2026, 16:09 |
