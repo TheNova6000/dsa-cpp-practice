@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 19** (14 Easy, 5 Medium)
+**Problems solved: 20** (15 Easy, 5 Medium)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -34,3 +34,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | Problem | Difficulty | Attempts | Solved |
 |---|---|---|---|
 | [Fix: Coldest Night Record](M02-arrays-strings-vectors/fix-max-array) | Easy | 4 | 10 Dec 2026, 00:02 |
+| [Reverse the Queue](M02-arrays-strings-vectors/reverse-array) | Easy | 11 | 10 Dec 2026, 10:30 |
