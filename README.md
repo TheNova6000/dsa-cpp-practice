@@ -2,7 +2,7 @@
 
 My accepted solutions from the course *Master C++*, published when a submission passes every test on the course's local judge.
 
-**Problems solved: 22** (17 Easy, 5 Medium)
+**Problems solved: 23** (18 Easy, 5 Medium)
 
 Each problem's folder has the statement, samples, my solution and every attempt I made.
 
@@ -37,3 +37,4 @@ Each problem's folder has the statement, samples, my solution and every attempt 
 | [Reverse the Queue](M02-arrays-strings-vectors/reverse-array) | Easy | 11 | 10 Dec 2026, 10:30 |
 | [Runner-up Score](M02-arrays-strings-vectors/second-largest) | Easy | 6 | 10 Dec 2026, 12:05 |
 | [Fix: Grace Marks](M02-arrays-strings-vectors/fix-pass-vector) | Easy | 1 | 10 Dec 2026, 12:06 |
+| [Unique Roll Numbers](M02-arrays-strings-vectors/dedupe-sorted) | Easy | 5 | 10 Dec 2026, 12:33 |
